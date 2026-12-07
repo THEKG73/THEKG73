@@ -1,16 +1,27 @@
-## Hi there 👋
+# ¡Hola! Soy Kevin Gomes 👋
 
-<!--
-**THEKG73/THEKG73** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de **Ingeniería de Computación** en la **Universidad Simón Bolívar (USB)**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Proyecto Destacado: VenArqAtlas
+Actualmente estoy desarrollando **[VenArqAtlas](https://venarqtlasprev.vercel.app/)**, un atlas web interactivo y responsivo diseñado para explorar puntos de interés arquitectónico en Venezuela.
+
+* **Características:** Visualización geoespacial dinámica, filtrado alfabético en tiempo real, vistas detalladas por obra y carruseles de imágenes.
+* **Stack técnico:** HTML5, CSS3, JavaScript (ES6+), Leaflet.js, OpenStreetMap, procesamiento de datos KML y despliegue continuo en Vercel.
+* **[Ver demo en vivo](https://venarqtlasprev.vercel.app/)**
+
+---
+
+### 🛠️ Tecnologías y Herramientas
+
+* **Lenguajes:** C++, Python, JavaScript, MATLAB, MIPS Assembly, HTML5, CSS3
+* **Web & Mapas:** Leaflet.js, diseño responsivo, Git & GitHub, Vercel CLI
+* **Intereses técnicos:** Estructuras de datos y algoritmos (programación competitiva en Codeforces), análisis numérico, arquitectura de computadoras y desarrollo frontend/fullstack.
+
+---
+
+### 📫 Contacto
+
+* **GitHub:** [@THEKG73](https://github.com/THEKG73)
+* **LinkedIn:** [Kevin Gomes]([https://linkedin.com/in/tu-usuario](https://www.linkedin.com/in/kevin-gomes-91a249278/))
