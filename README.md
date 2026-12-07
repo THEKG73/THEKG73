@@ -9,19 +9,18 @@ Actualmente estoy desarrollando **[VenArqAtlas](https://venarqtlasprev.vercel.ap
 
 * **Características:** Visualización geoespacial dinámica, filtrado alfabético en tiempo real, vistas detalladas por obra y carruseles de imágenes.
 * **Stack técnico:** HTML5, CSS3, JavaScript (ES6+), Leaflet.js, OpenStreetMap, procesamiento de datos KML y despliegue continuo en Vercel.
-* **[Ver demo en vivo](https://venarqtlasprev.vercel.app/)**
 
 ---
 
 ### 🛠️ Tecnologías y Herramientas
 
-* **Lenguajes:** C++, Python, JavaScript, MATLAB, MIPS Assembly, HTML5, CSS3
+* **Lenguajes:** C++, Kotlin, Java, Python, JavaScript, MIPS Assembly, HTML5, CSS3
 * **Web & Mapas:** Leaflet.js, diseño responsivo, Git & GitHub, Vercel CLI
-* **Intereses técnicos:** Estructuras de datos y algoritmos (programación competitiva en Codeforces), análisis numérico, arquitectura de computadoras y desarrollo frontend/fullstack.
+* **Intereses técnicos:** Estructuras de datos y algoritmos, análisis numérico, arquitectura de computadoras y desarrollo frontend/fullstack.
 
 ---
 
 ### 📫 Contacto
 
 * **GitHub:** [@THEKG73](https://github.com/THEKG73)
-* **LinkedIn:** [Kevin Gomes]([https://linkedin.com/in/tu-usuario](https://www.linkedin.com/in/kevin-gomes-91a249278/))
+* **LinkedIn:** [Kevin Gomes](https://www.linkedin.com/in/kevin-gomes-91a249278/)
